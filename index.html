@@ -1237,29 +1237,130 @@
           align-items: flex-start;
         }
       }
-    
-/* ==========================================================================
+
+      /* ==========================================================================
    SPECIALIST SERVICES SECTION
    ========================================================================== */
-.specialist-section { background: var(--navy-800); padding: 110px 0; position: relative; overflow: hidden; }
-.specialist-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--line-light); border: 1px solid var(--line-light); position: relative; z-index: 1; }
-.spec-card { background: var(--navy-800); padding: 52px 40px; display: flex; flex-direction: column; transition: background 0.4s var(--ease); position: relative; overflow: hidden; }
-.spec-card:hover { background: var(--navy-700); }
-.spec-card::before { content: ""; position: absolute; top: 0; left: 0; width: 100%; height: 3px; background: var(--gold-500); transform: scaleX(0); transform-origin: left; transition: transform 0.4s var(--ease); }
-.spec-card:hover::before { transform: scaleX(1); }
-.spec-card .sc-icon { width: 56px; height: 56px; background: rgba(201,148,26,0.12); border: 1px solid rgba(201,148,26,0.3); border-radius: 4px; display: flex; align-items: center; justify-content: center; margin-bottom: 32px; transition: background 0.3s ease, border-color 0.3s ease; }
-.spec-card:hover .sc-icon { background: rgba(201,148,26,0.22); border-color: var(--gold-500); }
-.spec-card .sc-icon svg { width: 28px; height: 28px; color: var(--gold-500); }
-.spec-card .sc-tag { font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold-500); font-weight: 600; margin-bottom: 14px; }
-.spec-card h3 { font-size: clamp(20px,2.2vw,26px); color: var(--off-white); margin-bottom: 18px; line-height: 1.15; }
-.spec-card p { font-size: 15px; color: var(--steel-300); line-height: 1.75; flex: 1; }
-.spec-card .sc-cta { display: inline-flex; align-items: center; gap: 8px; margin-top: 32px; font-family: var(--font-display); font-size: 13px; font-weight: 600; letter-spacing: 0.04em; color: var(--gold-400); transition: gap 0.3s var(--ease), color 0.25s ease; }
-.spec-card:hover .sc-cta { gap: 14px; color: var(--gold-300); }
-.spec-card .sc-cta svg { width: 16px; height: 16px; transition: transform 0.3s var(--ease); }
-.spec-card:hover .sc-cta svg { transform: translateX(4px); }
-@media (max-width: 900px) { .specialist-grid { grid-template-columns: 1fr; } .spec-card { padding: 40px 32px; } }
-
-</style>
+      .specialist-section {
+        background: var(--navy-800);
+        padding: 110px 0;
+        position: relative;
+        overflow: hidden;
+      }
+      .specialist-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1px;
+        background: var(--line-light);
+        border: 1px solid var(--line-light);
+        position: relative;
+        z-index: 1;
+      }
+      .spec-card {
+        background: var(--navy-800);
+        padding: 52px 40px;
+        display: flex;
+        flex-direction: column;
+        transition: background 0.4s var(--ease);
+        position: relative;
+        overflow: hidden;
+      }
+      .spec-card:hover {
+        background: var(--navy-700);
+      }
+      .spec-card::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 3px;
+        background: var(--gold-500);
+        transform: scaleX(0);
+        transform-origin: left;
+        transition: transform 0.4s var(--ease);
+      }
+      .spec-card:hover::before {
+        transform: scaleX(1);
+      }
+      .spec-card .sc-icon {
+        width: 56px;
+        height: 56px;
+        background: rgba(201, 148, 26, 0.12);
+        border: 1px solid rgba(201, 148, 26, 0.3);
+        border-radius: 4px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 32px;
+        transition:
+          background 0.3s ease,
+          border-color 0.3s ease;
+      }
+      .spec-card:hover .sc-icon {
+        background: rgba(201, 148, 26, 0.22);
+        border-color: var(--gold-500);
+      }
+      .spec-card .sc-icon svg {
+        width: 28px;
+        height: 28px;
+        color: var(--gold-500);
+      }
+      .spec-card .sc-tag {
+        font-size: 11px;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: var(--gold-500);
+        font-weight: 600;
+        margin-bottom: 14px;
+      }
+      .spec-card h3 {
+        font-size: clamp(20px, 2.2vw, 26px);
+        color: var(--off-white);
+        margin-bottom: 18px;
+        line-height: 1.15;
+      }
+      .spec-card p {
+        font-size: 15px;
+        color: var(--steel-300);
+        line-height: 1.75;
+        flex: 1;
+      }
+      .spec-card .sc-cta {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        margin-top: 32px;
+        font-family: var(--font-display);
+        font-size: 13px;
+        font-weight: 600;
+        letter-spacing: 0.04em;
+        color: var(--gold-400);
+        transition:
+          gap 0.3s var(--ease),
+          color 0.25s ease;
+      }
+      .spec-card:hover .sc-cta {
+        gap: 14px;
+        color: var(--gold-300);
+      }
+      .spec-card .sc-cta svg {
+        width: 16px;
+        height: 16px;
+        transition: transform 0.3s var(--ease);
+      }
+      .spec-card:hover .sc-cta svg {
+        transform: translateX(4px);
+      }
+      @media (max-width: 900px) {
+        .specialist-grid {
+          grid-template-columns: 1fr;
+        }
+        .spec-card {
+          padding: 40px 32px;
+        }
+      }
+    </style>
   </head>
   <body>
     <!-- ================= HEADER ================= -->
@@ -1649,73 +1750,125 @@
       </div>
     </section>
 
-<!-- ===== SPECIALIST SERVICES ===== -->
-<section class="specialist-section">
-  <div class="blueprint-grid" style="opacity:0.35;"></div>
-  <div class="container">
-    <div class="section-head" data-reveal>
-      <div>
-        <div class="eyebrow on-dark">Tailored for you</div>
-        <h2 style="color:var(--off-white);">Services built around your life stage</h2>
-      </div>
-      <p style="color:var(--steel-300);">Whether you're planning for retirement, building early wealth, or running a construction site — Ezet has a specialist offering for you.</p>
-    </div>
-    <div class="specialist-grid">
-
-      <div class="spec-card" data-reveal>
-        <div class="sc-icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-            <path d="M3 21h18M5 21V9l7-5 7 5v12"/>
-            <path d="M9 21v-5a3 3 0 016 0v5"/>
-            <circle cx="12" cy="6.5" r="1.5"/>
-          </svg>
+    <!-- ===== SPECIALIST SERVICES ===== -->
+    <section class="specialist-section">
+      <div class="blueprint-grid" style="opacity: 0.35"></div>
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <div class="eyebrow on-dark">Tailored for you</div>
+            <h2 style="color: var(--off-white)">
+              Services built around your life stage
+            </h2>
+          </div>
+          <p style="color: var(--steel-300)">
+            Whether you're planning for retirement, building early wealth, or
+            running a construction site — Ezet has a specialist offering for
+            you.
+          </p>
         </div>
-        <div class="sc-tag">For retirees &amp; elderly</div>
-        <h3>Secure Your Legacy Before You Rest</h3>
-        <p>You've worked hard your whole life. Let Ezet help you own a piece of land that will outlast you — stress-free, fully guided, and handled with complete transparency from search to title deed.</p>
-        <a href="contact.html" class="sc-cta">
-          Start your land journey
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-        </a>
-      </div>
+        <div class="specialist-grid">
+          <div class="spec-card" data-reveal>
+            <div class="sc-icon">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+              >
+                <path d="M3 21h18M5 21V9l7-5 7 5v12" />
+                <path d="M9 21v-5a3 3 0 016 0v5" />
+                <circle cx="12" cy="6.5" r="1.5" />
+              </svg>
+            </div>
+            <div class="sc-tag">For retirees &amp; elderly</div>
+            <h3>Secure Your Legacy Before You Rest</h3>
+            <p>
+              You've worked hard your whole life. Let Ezet help you own a piece
+              of land that will outlast you — stress-free, fully guided, and
+              handled with complete transparency from search to title deed.
+            </p>
+            <a href="contact.html" class="sc-cta">
+              Start your land journey
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path d="M5 12h14M13 6l6 6-6 6" />
+              </svg>
+            </a>
+          </div>
 
-      <div class="spec-card" data-reveal data-delay="120">
-        <div class="sc-icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-            <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
-          </svg>
+          <div class="spec-card" data-reveal data-delay="120">
+            <div class="sc-icon">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+              >
+                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
+              </svg>
+            </div>
+            <div class="sc-tag">For young buyers</div>
+            <h3>The Best Time to Own Land Was Yesterday</h3>
+            <p>
+              Don't wait until prices are out of reach. Ezet helps young
+              professionals and first-time buyers secure land early — building
+              wealth today that pays off for decades to come.
+            </p>
+            <a href="contact.html" class="sc-cta">
+              Build your wealth early
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path d="M5 12h14M13 6l6 6-6 6" />
+              </svg>
+            </a>
+          </div>
+
+          <div class="spec-card" data-reveal data-delay="240">
+            <div class="sc-icon">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+              >
+                <rect x="1" y="12" width="22" height="8" rx="2" />
+                <path d="M5 12V8a2 2 0 012-2h4l3 4" />
+                <path d="M16 12V6l4 6" />
+                <circle cx="6" cy="20" r="2" />
+                <circle cx="18" cy="20" r="2" />
+              </svg>
+            </div>
+            <div class="sc-tag">For construction sites</div>
+            <h3>Got a Site? We've Got the Machine.</h3>
+            <p>
+              From excavators to bulldozers, rent heavy equipment by the day,
+              week or project — professionally maintained, operator-available,
+              and delivered directly to your site.
+            </p>
+            <a href="contact.html" class="sc-cta">
+              Check equipment availability
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path d="M5 12h14M13 6l6 6-6 6" />
+              </svg>
+            </a>
+          </div>
         </div>
-        <div class="sc-tag">For young buyers</div>
-        <h3>The Best Time to Own Land Was Yesterday</h3>
-        <p>Don't wait until prices are out of reach. Ezet helps young professionals and first-time buyers secure land early — building wealth today that pays off for decades to come.</p>
-        <a href="contact.html" class="sc-cta">
-          Build your wealth early
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-        </a>
       </div>
-
-      <div class="spec-card" data-reveal data-delay="240">
-        <div class="sc-icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-            <rect x="1" y="12" width="22" height="8" rx="2"/>
-            <path d="M5 12V8a2 2 0 012-2h4l3 4"/>
-            <path d="M16 12V6l4 6"/>
-            <circle cx="6" cy="20" r="2"/>
-            <circle cx="18" cy="20" r="2"/>
-          </svg>
-        </div>
-        <div class="sc-tag">For construction sites</div>
-        <h3>Got a Site? We've Got the Machine.</h3>
-        <p>From excavators to bulldozers, rent heavy equipment by the day, week or project — professionally maintained, operator-available, and delivered directly to your site.</p>
-        <a href="contact.html" class="sc-cta">
-          Check equipment availability
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-        </a>
-      </div>
-
-    </div>
-  </div>
-</section>
+    </section>
 
     <!-- ================= WHY CHOOSE US / STATS ================= -->
     <section class="why-section">
@@ -1944,7 +2097,7 @@
                   <path
                     d="M3 5a2 2 0 012-2h3l2 5-2.5 1.5a11 11 0 005 5L14 12l5 2v3a2 2 0 01-2 2A16 16 0 013 5z"
                   /></svg
-                ><span>+ 08151282567</span>
+                ><span>+234 815 128 2567</span>
               </li>
               <li>
                 <svg
